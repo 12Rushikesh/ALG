@@ -1,0 +1,12 @@
+config/settings.py   ← ⭐ ALL YOUR CREDENTIALS AND CONFIG HERE
+core/
+  self_heal_container.py  ← standalone algorithm (copy this to any project)
+  vlm_ocr.py              ← Qwen3-VL reader
+  auto_pipeline.py        ← YOLO + VLM + self-heal in one call
+database/
+  db_connector.py         ← MySQL / SQLite, load-once pattern
+  mysql_setup.sql         ← run once to create tables
+app/
+  main_app.py             ← Streamlit UI
+tests/
+  test_algorithm.py       ← all unit tests

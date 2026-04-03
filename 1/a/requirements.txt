@@ -1,0 +1,29 @@
+# Kalmar Container Intelligence — Requirements
+
+# Core UI
+streamlit>=1.32.0
+
+# YOLO (damage detection)
+ultralytics>=8.1.0
+
+# Image processing
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Data display
+pandas>=2.0.0
+
+# ── VLM (Qwen3-VL-2B) — for automatic OCR ──────────────────
+# transformers>=4.40.0
+# accelerate>=0.28.0
+# torch>=2.1.0
+# torchvision>=0.16.0
+# qwen-vl-utils>=0.0.8
+# sentencepiece>=0.2.0
+#
+# Install GPU torch first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   pip install transformers accelerate qwen-vl-utils sentencepiece
+
+# MySQL (production only)
+# mysql-connector-python>=8.3.0

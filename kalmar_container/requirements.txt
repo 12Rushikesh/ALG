@@ -1,0 +1,31 @@
+# ═══════════════════════════════════════════════════
+#  Kalmar Container Intelligence — Requirements
+#  Install:  pip install -r requirements.txt
+# ═══════════════════════════════════════════════════
+
+# ── Core UI ──────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Images ───────────────────────────────────────
+Pillow>=10.0.0
+numpy>=1.26.0
+opencv-python>=4.9.0       # for CLAHE enhancement in pipeline
+
+# ── YOLO (container bbox detection) ──────────────
+ultralytics>=8.1.0
+
+# ── VLM OCR (Qwen3-VL-2B) ────────────────────────
+# Only needed for the camera/image pipeline tab.
+# Remove these if you only use the manual OCR test.
+transformers>=4.44.0
+accelerate>=0.30.0
+torch>=2.2.0               # GPU version: install manually from pytorch.org
+
+# ── MySQL (production DB only) ───────────────────
+# Only needed when DB_MODE = "mysql" in config/settings.py
+mysql-connector-python>=8.3.0
+
+# ── Optional speed boost ─────────────────────────
+# Levenshtein runs ~10x faster with rapidfuzz.
+# The algorithm works fine without it too.
+# rapidfuzz>=3.0.0
